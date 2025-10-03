@@ -1,0 +1,446 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: rgb(36, 34, 34);
+    color: #333;
+    direction: rtl; 
+    text-align: right;
+}
+
+header {
+    background-color: #8c00ff;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+h1, h2 {
+    color: #333;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 10px;
+    margin-top: 30px;
+}
+p{
+    color: wheat;
+}
+h2{
+    
+    color: white;
+}
+td{
+    color: white;
+}
+
+/* التنسيق العام للأقسام */
+section {
+    
+    padding: 20px;
+    margin: 20px auto;
+    max-width: auto;
+    background-color: rgb(22, 21, 21);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+/* تنسيق حقل البحث */
+.search-section {
+    text-align: center;
+}
+
+#searchInput {
+    padding: 10px 15px;
+    width: 80%;
+    max-width: 500px;
+    border: 2px solid #ccc;
+    border-radius: 20px;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+#searchInput:focus {
+    border-color: #007bff;
+}
+
+/* تنسيق الجداول */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 12px;
+    text-align: right;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: #007bff;
+    color: white;
+}
+
+tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* تنسيق بطاقات المواد التعليمية */
+.courses-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.course-card {
+    background-color: #343435;
+    padding: 20px;
+    border-radius: 12px;
+    width: 250px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    text-align: center;
+}
+
+.course-card h3 {
+    margin-top: 0;
+    color: #007bff;
+    border-bottom: none;
+}
+
+.course-card button {
+    background-color: #db2fcd;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.course-card button:hover {
+    background-color: #0026ff;
+}
+button {
+    position: relative;
+    padding: 10px 20px;
+    border-radius: 7px;
+    border: 1px solid rgb(61, 106, 255);
+    font-size: 14px;
+    text-transform: uppercase;
+    font-weight: 600;
+    letter-spacing: 2px;
+    background: transparent;
+    color: #fff;
+    overflow: hidden;
+    box-shadow: 0 0 0 0 transparent;
+    -webkit-transition: all 0.2s ease-in;
+    -moz-transition: all 0.2s ease-in;
+    transition: all 0.2s ease-in;
+  }
+  
+  button:hover {
+    background: rgb(61, 106, 255);
+    box-shadow: 0 0 30px 5px rgba(0, 142, 236, 0.815);
+    -webkit-transition: all 0.2s ease-out;
+    -moz-transition: all 0.2s ease-out;
+    transition: all 0.2s ease-out;
+  }
+  
+  button:hover::before {
+    -webkit-animation: sh02 0.5s 0s linear;
+    -moz-animation: sh02 0.5s 0s linear;
+    animation: sh02 0.5s 0s linear;
+  }
+  
+  button::before {
+    content: '';
+    display: block;
+    width: 0px;
+    height: 86%;
+    position: absolute;
+    top: 7%;
+    left: 0%;
+    opacity: 0;
+    background: #fff;
+    box-shadow: 0 0 50px 30px #fff;
+    -webkit-transform: skewX(-20deg);
+    -moz-transform: skewX(-20deg);
+    -ms-transform: skewX(-20deg);
+    -o-transform: skewX(-20deg);
+    transform: skewX(-20deg);
+  }
+  
+  @keyframes sh02 {
+    from {
+      opacity: 0;
+      left: 0%;
+    }
+  
+    50% {
+      opacity: 1;
+    }
+  
+    to {
+      opacity: 0;
+      left: 100%;
+    }
+  }
+  
+  button:active {
+    box-shadow: 0 0 0 0 transparent;
+    -webkit-transition: box-shadow 0.2s ease-in;
+    -moz-transition: box-shadow 0.2s ease-in;
+    transition: box-shadow 0.2s ease-in;
+  }
+
+
+
+
+
+
+      
+
+
+
+
+.button {
+    position: relative;
+    text-decoration: none;
+    color: #fff;
+    background: linear-gradient(45deg, #0ce39a, #69007f, #fc0987);
+    padding: 14px 25px;
+    border-radius: 10px;
+    font-size: 1.25em;
+    cursor: pointer;
+  }
+  
+  .button span {
+    position: relative;
+    z-index: 1;
+  }
+  
+  .button::before {
+    content: "";
+    position: absolute;
+    inset: 1px;
+    background: #272727;
+    border-radius: 9px;
+    transition: 0.5s;
+  }
+  
+  .button:hover::before {
+    opacity: 0.7;
+  }
+  
+  .button::after {
+    content: "";
+    position: absolute;
+    inset: 0px;
+    background: linear-gradient(45deg, #0ce39a, #69007f, #fc0987);
+    border-radius: 9px;
+    transition: 0.5s;
+    opacity: 0;
+    filter: blur(20px);
+  }
+  
+  .button:hover:after {
+    opacity: 1;
+  }
+  
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.text-attac{
+  font-size: 2rem;
+  font-weight: 800;
+  background: linear-gradient(90deg, #2feed5, #69007f);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  transform-style: preserve-3d;
+
+}
+
+/* فئة لإخفاء العناصر */
+.hidden {
+    display: none !important;
+}
+.hph{
+    color: white;
+    font-size: 35px;
+}
+
+#noResults {
+    color: red;
+    text-align: center;
+    font-size: 1.2em;
+    padding: 10px;
+}
+
+/* تنسيق جزء الجدول الخاص بالمادة */
+.course-details {
+    border: 2px solid #007bff;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* تنسيقات أساسية */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* ------------------------------------- */
+/* تنسيق زر الهامبرغر الثابت (Toggle Button) */
+/* ------------------------------------- */
+
+.toggle-button {
+    display: flex; /* لجعله مرئياً دائماً */
+    flex-direction: column;
+    justify-content: space-between;
+    width: 35px;
+    height: 30px;
+    cursor: pointer;
+    color: red;
+    
+    /* تثبيت الزر في الزاوية العلوية اليسرى */
+    position: fixed; /* مفتاح تثبيت العنصر */
+    top: 20px;
+    left: 20px; /* المسافة من اليسار */
+    z-index: 1000; /* لضمان ظهوره فوق باقي العناصر */
+}
+
+.toggle-button .bar {
+    height: 5px;
+    width: 100%;
+    background-color: #333; /* لون الأشرطة */
+    border-radius: 5px;
+    transition: all 0.3s ease; /* لإضافة حركة سلسة */
+}
+
+/* ------------------------------------- */
+/* تنسيق القائمة الجانبية (Sidebar Menu) */
+/* ------------------------------------- */
+
+.navbar-links {
+    position: fixed; /* تثبيت القائمة */
+    top: 0;
+    left: 0;
+    height: 100%; /* تأخذ ارتفاع الشاشة بالكامل */
+    width: 0; /* **إخفاء القائمة افتراضياً** */
+    background-color: #222;
+    overflow-x: hidden; /* إخفاء أي محتوى يتجاوز العرض */
+    transition: 0.5s; /* لإضافة تأثير انتقالي عند الفتح والإغلاق */
+    z-index: 999;
+    padding-top: 60px; /* مسافة من الأعلى */
+}
+
+/* تنسيق القائمة عند فتحها (عند وجود كلاس active) */
+.navbar-links.active {
+    width: 250px; /* **إظهار القائمة** بعرض 250 بكسل */
+}
+
+.navbar-links ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.navbar-links li a {
+    padding: 15px 20px;
+    text-decoration: none;
+    font-size: 18px;
+    color: white;
+    display: block;
+    transition: 0.3s;
+    text-align: right;
+}
+
+.navbar-links li a:hover {
+    background-color: #555;
+}/* ... (التنسيقات الأساسية المتبقية من المثال السابق) ... */
+
+/* ------------------------------------- */
+/* تنسيق زر الهامبرغر الثابت (Toggle Button) */
+/* ------------------------------------- */
+
+.toggle-button {
+    display: flex; 
+    flex-direction: column;
+    justify-content: space-between;
+    width: 35px;
+    height: 30px;
+    cursor: pointer;
+    
+    /* تثبيت الزر في الزاوية العلوية اليسرى */
+    position: fixed; 
+    top: 20px;
+    left: 20px; 
+    z-index: 1000; 
+}
+
+.toggle-button .bar {
+    height: 5px;
+    width: 100%;
+    background-color: #FF0000; /* التعديل: تلوين الأشرطة باللون الأحمر */
+    border-radius: 5px;
+    transition: all 0.3s ease; /* إضافة حركة سلسة */
+}
+
+/* ------------------------------------- */
+/* تحويل زر الهامبرغر إلى X (عند إضافة كلاس active) */
+/* ------------------------------------- */
+
+/* 1. إخفاء الشريط الأوسط */
+.toggle-button.active .bar:nth-child(2) {
+    opacity: 0; /* جعله شفافًا تمامًا */
+}
+
+/* 2. تدوير الشريط العلوي (الذي هو أول عنصر) بمقدار 45 درجة */
+.toggle-button.active .bar:nth-child(1) {
+    transform: translateY(12px) rotate(45deg); 
+    /* ملاحظة: 12px هي قيمة مسافة النقل العمودي ليتوسط الأشرطة الأخرى */
+}
+
+/* 3. تدوير الشريط السفلي (الذي هو آخر عنصر) بمقدار -45 درجة */
+.toggle-button.active .bar:nth-child(3) {
+    transform: translateY(-12px) rotate(-45deg); 
+    /* ملاحظة: -12px هي قيمة مسافة النقل العمودي ليتوسط الأشرطة الأخرى */
+}
+
+/* ------------------------------------- */
+/* ... (تنسيقات القائمة الجانبية المتبقية من المثال السابق) ... */
+
+.navbar-links {
+    position: fixed; 
+    top: 0;
+    left: 0;
+    height: 100%; 
+    width: 0; 
+    background-color: #222;
+    overflow-x: hidden;
+    transition: 0.5s; 
+    z-index: 999;
+    padding-top: 60px;
+}
+
+.navbar-links.active {
+    width: 250px; 
+}
+/* ... (بقية تنسيقات الروابط) ... */

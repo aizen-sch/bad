@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أوقات استقبال الأساتذة والمواد التعليمية</title>
+    <link rel="stylesheet" href="sosl_time.CSS">
+    <link rel="icon" href="/static/assets/images/ICO1.PNG.ico"> 
+</head>
+<body>
+
+
+    <section class="search-section">
+        <a href="#" class="toggle-button">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+    </a>
+    
+    <div class="navbar-links">
+        <ul>
+            <li><a href="index.html">HOME</a></li>
+                <li><a href="nfive.html">Sections</a></li>
+                <li><a href="study.html">Study</a></li>
+                <li><a href="{{ url_for('logout') }}">back</a></li>
+        </ul>
+    </div>
+    
+    
+    </nav>
+
+        <input type="text" id="searchInput" placeholder="ابحث باسم الأستاذ أو المادة...">
+    </section>
+
+    <section class="reception-schedule hidden">
+        <h2>نتائج البحث</h2>
+        <table id="scheduleTable">
+            <thead>
+                <tr>
+                    <th>الأستاذ</th>
+                    <th>المادة</th>
+                    <th>اليوم</th>
+                    <th>الوقت</th>
+                    <th>المكتب/المكان</th>
+                </tr>
+            </thead>
+            <tbody id="scheduleBody">
+                </tbody>
+        </table>
+        <p id="noResults" class="hidden">لا توجد نتائج مطابقة لبحثك.</p>
+    </section>
+
+    <section class="courses-section">
+        <h2 class="hph">قائمة المواد التعليمية</h2>
+        <div class="courses-list">
+            
+            <div class="course-card" data-course-name="رياضيات">
+                <h3>رياضيات ➕</h3>
+                <p>مواعيد استقبال أساتذة الرياضيات.</p>
+                <button onclick="showCourseSchedule('رياضيات')">جدول استقبال المادة</button>
+            </div>
+            
+            <div class="course-card" data-course-name="فيزياء">
+                <h3>فيزياء ⚛️</h3>
+                <p>مواعيد استقبال أساتذة الفيزياء.</p>
+                <button onclick="showCourseSchedule('فيزياء')">جدول استقبال المادة</button>
+            </div>
+            
+            <div class="course-card" data-course-name="علوم">
+                <h3>علوم 🔬</h3>
+                <p>مواعيد استقبال أساتذة العلوم و الحياة</p>
+                <button onclick="showCourseSchedule('علوم')">جدول استقبال المادة</button>
+            </div>
+
+            <div class="course-card" data-course-name="اعلام آلي">
+                <h3>اعلام آلي 💻</h3>
+                <p>مواعيد استقبال أساتذة الإعلام الآلي (الحاسوب).</p>
+                <button onclick="showCourseSchedule('اعلام آلي')">جدول استقبال المادة</button>
+            </div>
+
+            <div class="course-card" data-course-name="هندسة مدنية">
+                <h3>هندسة مدنية 🏗️</h3>
+                <p>مواعيد استقبال أساتذة الهندسة المدنية.</p>
+                <button onclick="showCourseSchedule('هندسة مدنية')">جدول استقبال المادة</button>
+            </div>
+
+            <div class="course-card" data-course-name="هندسة ميكانيكية">
+                <h3>هندسة ميكانيكية ⚙️</h3>
+                <p>مواعيد استقبال أساتذة الهندسة الميكانيكية.</p>
+                <button onclick="showCourseSchedule('هندسة ميكانيكية')">جدول استقبال المادة</button>
+            </div>
+            
+            <div class="course-card" data-course-name="تربية بدنية">
+                <h3>تربية بدنية 🏃‍♂️</h3>
+                <p>مواعيد استقبال أساتذة التربية البدنية.</p>
+                <button onclick="showCourseSchedule('تربية بدنية')">جدول استقبال المادة</button>
+            </div>
+
+            <div class="course-card" data-course-name="تسيير و اقتصاد">
+                <h3>تسيير و اقتصاد 📈</h3>
+                <p>مواعيد استقبال أساتذة التسيير والاقتصاد.</p>
+                <button onclick="showCourseSchedule('تسيير و اقتصاد')">جدول استقبال المادة</button>
+            </div>
+            
+            <div class="course-card" data-course-name="علوم اسلامية">
+                <h3>علوم اسلامية 🕌</h3>
+                <p>مواعيد استقبال أساتذة العلوم الإسلامية.</p>
+                <button onclick="showCourseSchedule('علوم اسلامية')">جدول استقبال المادة</button>
+            </div>
+            
+            <div class="course-card" data-course-name="علوم اجتماعية">
+                <h3>علوم اجتماعية 👥</h3>
+                <p>مواعيد استقبال أساتذة العلوم الاجتماعية.</p>
+                <button onclick="showCourseSchedule('علوم اجتماعية')">جدول استقبال المادة</button>
+            </div>
+
+            <div class="course-card" data-course-name="لغة عربية">
+                <h3>لغة عربية ✍️</h3>
+                <p>مواعيد استقبال أساتذة اللغة العربية.</p>
+                <button onclick="showCourseSchedule('لغة عربية')">جدول استقبال المادة</button>
+            </div>
+            
+            <div class="course-card" data-course-name="لغة فرنسية">
+                <h3>لغة فرنسية FR</h3>
+                <p>مواعيد استقبال أساتذة اللغة الفرنسية.</p>
+                <button onclick="showCourseSchedule('لغة فرنسية')">جدول استقبال المادة</button>
+            </div>
+            
+            <div class="course-card" data-course-name="لغة انجليزية">
+                <h3>لغة انجليزية ENG</h3>
+                <p>مواعيد استقبال أساتذة اللغة الإنجليزية.</p>
+                <button onclick="showCourseSchedule('لغة انجليزية')">جدول استقبال المادة</button>
+            </div>
+
+             <div class="course-card" data-course-name="لغة اسبانية">
+                <h3>لغة اسبانية ES</h3>
+                <p>مواعيد استقبال أساتذة اللغة الإسبانية.</p>
+                <button onclick="showCourseSchedule('لغة اسبانية')">جدول استقبال المادة</button>
+            </div>
+            
+        </div>
+    </section>
+
+    <section id="courseScheduleDetails" class="course-details hidden">
+        <h2 id="courseTitle"></h2>
+        <p>هذا هو جدول استقبال أساتذة مادة <strong id="courseNamePlaceholder"></strong>.</p>
+        <table>
+            <thead>
+                <tr>
+                    <th>الأستاذ</th>
+                    <th>اليوم</th>
+                    <th>الوقت</th>
+                    <th>المكان</th>
+                </tr>
+            </thead>
+            <tbody id="specificScheduleBody">
+                </tbody>
+        </table>
+        <button onclick="hideCourseSchedule()">إخفاء الجدول</button>
+    </section>
+    
+    <script src="time.js"></script>
+</body>
+</html>
